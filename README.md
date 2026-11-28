@@ -2,6 +2,18 @@
 
 ![cakey](./cakey.gif)
 
+<table>
+<tr>
+<td align="center" width="350">
+testing testing ♡
+<br><br>
+<img src="./banner.jpeg" width="150">
+<br><br>
+ttttessttttt
+</td>
+</tr>
+</table>
+
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=30&pause=1000&color=A0B2B8&background=60605266&width=535&height=60&lines=%E3%85%A4Drunken+monologues%2C+confused+because;%E3%85%A4%E3%85%A4%E3%85%A4..it's+not+like+im+falling+in+love;%E3%85%A4%E3%85%A4I+just+want+you%2C+to+do+me+no+good..;%E3%85%A4%E3%85%A4%E3%85%A4and+you+look+like+you+could+%E2%99%A1" alt="Typing SVG" /></a>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![𝒶𝓃𝑔𝑒𝓁𝓈໒꒱](https://komarev.com/ghpvc/?username=bwunnie&style=plastic&color=lightgrey&label=𝒶𝓃𝑔𝑒𝓁𝓈໒꒱) 

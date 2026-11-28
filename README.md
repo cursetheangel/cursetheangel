@@ -5,33 +5,15 @@
 <table>
 <tr>
 <td align="center" width="350" >
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=#FFD6EB&center=true&width=300&lines=fallen+angels+%E2%99%A1">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FFD6EB&center=true&width=300&lines=fallen+angels+%E2%99%A1">
 <br><br>
 <img src="./Banner.jpeg" width="300" >
 <br><br>
-<img src="./We%20Heart%20It.gif" width="50"> 𓂃˖ ࣪⊹ '𝘴𝘰𝘳𝘳𝘺, 𝘣𝘶𝘵 𝘪𝘮 𝘯𝘰𝘵 𝘰𝘯 𝘵𝘩𝘦 𝘮𝘦𝘯𝘶'
-
+<img src="./We%20Heart%20It.gif" width="50"> ⊹ '𝘴𝘰𝘳𝘳𝘺, 𝘣𝘶𝘵 𝘪𝘮 𝘯𝘰𝘵 𝘰𝘯 𝘵𝘩𝘦 𝘮𝘦𝘯𝘶'
 </td>
 </tr>
 </table>
 
-table>
-<tr>
-<td align="center" width="350">
-<img src="./title.png" width="300">
-<br><br>
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FF9ECF&center=true&width=300&lines=fallen+to+my+profile+%E2%99%A1">
-<br>
-<img src="./cakey.gif" width="150">
-<br><br>
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=A7D8F5&center=true&width=300&lines=Thank+you+for+visiting!">
-<br><br>
-<a href="LINK_1"><img src="./stamp1.gif" width="90"></a>
-<a href="LINK_2"><img src="./stamp2.gif" width="90"></a>
-<a href="LINK_3"><img src="./stamp3.gif" width="90"></a>
-</td>
-</tr>
-</table>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=30&pause=1000&color=A0B2B8&background=60605266&width=535&height=60&lines=%E3%85%A4Drunken+monologues%2C+confused+because;%E3%85%A4%E3%85%A4%E3%85%A4..it's+not+like+im+falling+in+love;%E3%85%A4%E3%85%A4I+just+want+you%2C+to+do+me+no+good..;%E3%85%A4%E3%85%A4%E3%85%A4and+you+look+like+you+could+%E2%99%A1" alt="Typing SVG" /></a>
 

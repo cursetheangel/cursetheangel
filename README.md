@@ -4,12 +4,30 @@
 
 <table>
 <tr>
+<td align="center" width="350" >
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FF9ECF&center=true&width=300&lines=fallen+angels+%E2%99%A1">
+<br><br>
+<img src="./Banner.jpeg" width="300" >
+<br><br>
+![We Heart It.gif] (./We Heart It.gif) ttttessttttt
+</td>
+</tr>
+</table>
+
+table>
+<tr>
 <td align="center" width="350">
-testing testing ♡
+<img src="./title.png" width="300">
 <br><br>
-<img src="./banner.jpeg" width="150">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FF9ECF&center=true&width=300&lines=fallen+to+my+profile+%E2%99%A1">
+<br>
+<img src="./cakey.gif" width="150">
 <br><br>
-ttttessttttt
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=A7D8F5&center=true&width=300&lines=Thank+you+for+visiting!">
+<br><br>
+<a href="LINK_1"><img src="./stamp1.gif" width="90"></a>
+<a href="LINK_2"><img src="./stamp2.gif" width="90"></a>
+<a href="LINK_3"><img src="./stamp3.gif" width="90"></a>
 </td>
 </tr>
 </table>

@@ -2,6 +2,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![𝒶𝓃𝑔𝑒𝓁𝓈໒꒱](https://komarev.com/ghpvc/?username=bwunnie&style=plastic&color=lightgrey&label=𝒶𝓃𝑔𝑒𝓁𝓈໒꒱) 
 
+<img src="./Screenshot_2026-11-29_at_03.20.53-removebg-preview.png" width="280" align="left">
 <table>
 <tr>
 <td align="center" width="350">
@@ -13,6 +14,7 @@
 </td>
 </tr>
 </table>
+<br clear="all">
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ˚₊‧꒰ა <a href="https://sleepingbunny.straw.page">𝘴𝘵𝘳𝘢𝘸𝘱𝘨 </a> ⊹ <a href="https://guns.lol/kittenish">𝘨𝘶𝘯𝘴.𝘭𝘰𝘭 </a> ໒꒱ ‧₊˚

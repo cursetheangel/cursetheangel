@@ -5,11 +5,12 @@
 <table>
 <tr>
 <td align="center" width="350" >
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FF9ECF&center=true&width=300&lines=fallen+angels+%E2%99%A1">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=#FFD6EB&center=true&width=300&lines=fallen+angels+%E2%99%A1">
 <br><br>
 <img src="./Banner.jpeg" width="300" >
 <br><br>
-![We Heart It.gif] (./We Heart It.gif) ttttessttttt
+<img src="./We%20Heart%20It.gif" width="50"> 𓂃˖ ࣪⊹ '𝘴𝘰𝘳𝘳𝘺, 𝘣𝘶𝘵 𝘪𝘮 𝘯𝘰𝘵 𝘰𝘯 𝘵𝘩𝘦 𝘮𝘦𝘯𝘶'
+
 </td>
 </tr>
 </table>

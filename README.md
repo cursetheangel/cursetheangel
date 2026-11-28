@@ -1,15 +1,17 @@
-<img width="1076" height="75" alt="image" src="https://github.com/user-attachments/assets/a4bf49a6-7e58-4d15-bc4d-16802b77e4b7" />
-
 ![cakey](./cakey.gif)
 
 <table>
 <tr>
 <td align="center" width="350" >
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FFD6EB&center=true&width=300&lines=fallen+angels+%E2%99%A1">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FFD6EB&center=true&width=300&lines=Welcome+Fallen+angels+%E2%99%A1">
 <br><br>
 <img src="./Banner.jpeg" width="300" >
 <br><br>
-<img src="./We%20Heart%20It.gif" width="50"> ⊹ '𝘴𝘰𝘳𝘳𝘺, 𝘣𝘶𝘵 𝘪𝘮 𝘯𝘰𝘵 𝘰𝘯 𝘵𝘩𝘦 𝘮𝘦𝘯𝘶'
+<p align="center">
+
+<img src="./We%20Heart%20It.gif" width="50" align="middle"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=FEF0FF&width=225&height=25&duration=1&repeat=false&center=false&vCenter=true&lines=sorry,+but+im+not+on+the+menu" align="middle">
+</p>
+</p>
 </td>
 </tr>
 </table>

@@ -12,8 +12,7 @@
 <br>
 <img src="./We%20Heart%20It.gif" width="50" align="middle"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=FEF0FF&width=225&height=25&duration=1&repeat=false&center=false&vCenter=true&lines=sorry,+but+im+not+on+the+menu.." align="middle">
 
-<img src="./_ (23).gif" width="50" align="middle">
- 
+<img src="./_ (23).gif" width="200" align="middle">
   <br><br>
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=D9A5B3&center=true&vCenter=true&width=300&height=30&duration=1&repeat=false&lines=Miyuu+or+yuu+%E2%80%A2+she/her">
 <br>

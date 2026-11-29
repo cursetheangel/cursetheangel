@@ -46,11 +46,6 @@
 </table>
 <br clear="all">
 
-
-
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ˚₊‧꒰ა <a href="https://sleepingbunny.straw.page">𝘴𝘵𝘳𝘢𝘸𝘱𝘨 </a> ⊹ <a href="https://guns.lol/kittenish">𝘨𝘶𝘯𝘴.𝘭𝘰𝘭 </a> ໒꒱ ‧₊˚
-
-
 <table>
   <tr>
 

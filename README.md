@@ -1,4 +1,3 @@
-![cakey](./cakey.gif)
 <img src="./🥛   𝙈𝘪𝘭𝘬  ◞   𝖥𝗈𝗋𝗌𝖺𝗄𝖾𝗇.gif" width="1000" align="left" vspace="110">
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![𝒶𝓃𝑔𝑒𝓁𝓈໒꒱](https://komarev.com/ghpvc/?username=bwunnie&style=plastic&color=lightgrey&label=𝒶𝓃𝑔𝑒𝓁𝓈໒꒱) 
 
@@ -59,4 +58,4 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&redirect=true)
 
-<img width="1076" height="75" alt="image" src="https://github.com/user-attachments/assets/a4bf49a6-7e58-4d15-bc4d-16802b77e4b7" />
+![cakey](./cakey.gif)

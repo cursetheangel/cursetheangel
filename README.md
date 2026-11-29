@@ -29,10 +29,16 @@
 <a href="LINK_1"><img src="./stamp1.gif" width="85"></a>
 <a href="LINK_2"><img src="./stamp2.gif" width="85"></a>
 <a href="LINK_3"><img src="./stamp3.gif" width="85"></a>
+<p align="center">
+<a href="https://sleepingbunny.straw.page"><img src="./10cm_Resident_Requiem_Leon_Scott_Kennedy_Plu%CC%88schfigur_Anime_Leon_Figuren_Cosplay_Anziehpuppe-removebg-preview.png" width="100" align="middle"></a>&nbsp;<a href="https://guns.lol/kittenish"><img src="./__-_2026-11-29T124115.818-removebg-preview.png" width="100" align="middle"></a>
+</p>
+
 </td>
 </tr>
 </table>
 <br clear="all">
+
+<br>
 
 </td>
 </tr>

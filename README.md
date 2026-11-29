@@ -2,11 +2,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![𝒶𝓃𝑔𝑒𝓁𝓈໒꒱](https://komarev.com/ghpvc/?username=bwunnie&style=plastic&color=lightgrey&label=𝒶𝓃𝑔𝑒𝓁𝓈໒꒱) 
 
-<div align="left">
-<img src="./Screenshot_2026-11-29_at_03.31.24-removebg-preview.png" width="280">
-<br>
-<img src="./Серебристые украшалочки на прозрачном фоне+код_ Обсуждение на LiveInternet - Российский Сервис Онлайн-Дневников.gif" width="280">
-</div>
+<img src="./leon-spiral-clean.gif" width="280" align="left" vspace="110">
 
 <table>
 <tr>

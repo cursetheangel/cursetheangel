@@ -15,7 +15,7 @@
 
 <img src="./_ (23).gif" width="200" align="middle">
   <br><br>
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=D9A5B3&center=true&vCenter=true&width=300&height=30&duration=1&repeat=false&lines=Miyuu+or+yuu+%E2%80%A2+she/her"><img src="./Kawaii%20Princess.gif" width="35" align="middle">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=D9A5B3&center=true&vCenter=true&width=185&height=30&duration=1&repeat=false&lines=Miyuu+or+yuu+%E2%80%A2+she/her"><img src="./Kawaii%20Princess.gif" width="35" align="middle">
 <br>
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=E8BFC0&center=true&vCenter=true&width=300&height=30&duration=1&repeat=false&lines=ISFP-T+%E2%80%A2+18yo+%E2%80%A2+pansexual">
 <br>

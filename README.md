@@ -25,7 +25,7 @@
 <br>
 <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&size=16&color=F5E0D5&center=true&vCenter=true&width=300&height=30&duration=1&repeat=false&lines=%E5%88%A5%E6%89%93%E8%81%BD%E6%88%91%EF%BC%8C%E6%88%91%E5%B0%8D%E8%AA%B0%E9%83%BD%E4%B8%8D%E4%B8%80%E6%A8%A3%E3%80%82">
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=FFF0E5&width=185&height=30&duration=1&repeat=false&center=false&vCenter=true&lines=strawpage+and+guns+below!" align="middle">&nbsp;<img src="./Kawaii%20Princess.gif" width="35" align="middle">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=694951&background=E8BFC0&width=210&height=30&duration=1&repeat=false&center=true&vCenter=true&lines=strawpage+and+guns+below!" align="middle">&nbsp;<img src="./Kawaii%20Princess.gif" width="35" align="middle">
 <br><br>
 <a href="LINK_1"><img src="./stamp1.gif" width="85"></a>
 <a href="LINK_2"><img src="./stamp2.gif" width="85"></a>

@@ -49,7 +49,7 @@
 <table>
   <tr>
 
-  <img src="./pink-kitty-bubble-clean.gif" width="200" align="right">
+  <img src="./pink-kitty-bubble-clean.gif" width="700" align="right">
     
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&redirect=true)
 

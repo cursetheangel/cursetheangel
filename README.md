@@ -11,7 +11,7 @@
 <br>
 <img src="./Banner.jpeg" width="300">
 <br>
-<img src="./We%20Heart%20It.gif" width="50" align="middle"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=FEF0FF&width=225&height=25&duration=1&repeat=false&center=false&vCenter=true&lines=yeah+bmf+pls+omg.." align="middle">
+<img src="./We%20Heart%20It.gif" width="50" align="middle"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=FEF0FF&width=225&height=25&duration=1&repeat=false&center=false&vCenter=true&lines=bmf,+int+and+c*h+enc!" align="middle">
 
 <img src="./_ (23).gif" width="200" align="middle">
   <br><br>

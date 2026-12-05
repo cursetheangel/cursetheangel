@@ -17,7 +17,7 @@
   <br><br>
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&color=D9A5B3&center=false&vCenter=true&width=165&height=30&duration=1&repeat=false&lines=Miyuu+or+yuu+%E2%80%A2+she/her" align="middle"><img src="./Kawaii%20Princess.gif" width="25" align="middle">
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=E8BFC0&center=true&vCenter=true&width=300&height=30&duration=1&repeat=false&lines=ISFP-T+%E2%80%A2+18yo+%E2%80%A2+pansexual">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=E8BFC0&center=true&vCenter=true&width=300&height=30&duration=1&repeat=false&lines=ISFP-T+%E2%80%A2+18yo+%E2%80%A2+pan+%E2%80%A2+6w5">
 <br>
 <img src="./GIFs 🎒.gif" width="35" align="middle"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=F2D0C4&width=185&height=30&duration=1&repeat=false&vCenter=true&lines=Leon+kennedy+no.1+glazer" align="middle">
 <br>

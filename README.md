@@ -63,5 +63,11 @@
 
 <br clear="all">
 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&color=694951&background=E8BFC0&width=450&height=30&duration=1&repeat=false&center=true&vCenter=true&lines=look+at+these+losers,+i+love+u+all+(also+bibi+but+she+aint+here+so+ok)" align="middle">&nbsp;
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<img width="538" height="340" alt="image" src="https://github.com/user-attachments/assets/677460f5-5018-4f06-8c28-6b03f989ea5c" />
+
+
 ![cakey](./cakey.gif)
 

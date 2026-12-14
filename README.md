@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td align="center" width="350">
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FFD6EB&center=true&vCenter=true&width=300&height=25&lines=Welcome+Fallen+angels+%E2%99%A1">
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FFD6EB&center=true&vCenter=true&width=300&height=25&lines=%23never+be+nonchalant+%E2%99%A1">
 <br>
 <img src="./Banner.jpeg" width="300">
 <br>
